@@ -25,13 +25,11 @@ no WordPress, no CMS, no framework. I designed, built and run it alone: code, da
 
 ## At a glance
 
-<!-- TODO: bookings per month from the DB query -->
-
 | | |
 | --- | --- |
 | Matches recorded | **2,745** (1,159 in 2026 alone) |
 | Players | **152** have played at least one match, **82** active right now — up from about 36 registered players at launch |
-| Court bookings | **600+ per month** |
+| Court bookings | **9,800+** since the booking module went live (Nov 2024) — **~475 a month** over the last 12 months, **+41%** year on year, peak 647 |
 | Google Search | **~1,400 clicks and ~5,500 impressions a month**, average position ~5 (last 3 months) |
 | Users on phones | **80%+** of search traffic — the whole UI is mobile-first |
 | Leagues | **3** (singles, doubles, finals tournament) |
