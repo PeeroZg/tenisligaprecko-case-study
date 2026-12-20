@@ -67,7 +67,7 @@ admin pages ──┘          │
                          ├─ cluster helpers: leagues · ELO · brackets · reservations · auth · gallery
                          └─ ui_helper: one component per UI element (search, table, pager, modal…)
                                            │
-                                     MariaDB (37+ tables)
+                                     MariaDB (42 tables)
 ```
 
 - **Plain PHP 8.4 + mysqli with prepared statements everywhere.** No ORM; small helpers (`db_one`, `db_all`, `db_exec`) keep queries short and safe.
